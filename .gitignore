@@ -1,0 +1,10 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Output images
+objects_local.jpg
+people_local.jpg
+
+# OS generated files
+.DS_Store
